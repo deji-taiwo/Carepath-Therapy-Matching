@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="CarePath — therapy matching and care onboarding. A product case study and interactive prototype by Ayodeji Taiwo, Product Owner & Product Manager | Design-Led, Dallas, TX." />
+<link rel="icon" href="data:," />
+<title>CarePath — Therapy Matching &amp; Care Onboarding</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <p class="eyebrow">Flagship project · Healthcare consumer</p>
+    <h1>CarePath</h1>
+    <p class="lede">Therapy matching that shows its work. Answer a few calm questions, see <em>why</em> each therapist fits, and know the price before you ever book — no opaque algorithm, no surprise bills.</p>
+    <div class="chips">
+      <span class="chip">Trust, funnel &amp; experimentation</span>
+      <span class="chip">Guided matching flow</span>
+      <span class="chip">Transparent pricing</span>
+      <span class="chip">WCAG-minded design</span>
+    </div>
+    <div class="btnrow">
+      <a class="btn" href="#matcher">Try the matcher</a>
+      <a class="btn secondary" href="#story">Read the product story</a>
+    </div>
+    <p class="small muted">A product case study &amp; interactive prototype by <strong>Ayodeji Taiwo</strong> — Product Owner &amp; Product Manager | Design-Led, Dallas, TX. Therapist profiles below are fictional sample data; nothing here is medical advice, a diagnosis, or a real booking.</p>
+    <div class="crisis" role="note">
+      <strong>If you’re in crisis right now:</strong> in the US, call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline) — free, confidential, 24/7. If you or someone else is in immediate danger, call <strong>911</strong>. CarePath matching is for ongoing care, not emergencies.
+    </div>
+  </header>
+
+  <section id="matcher" aria-label="Therapy matching prototype">
+    <div class="card flow" id="flowCard" aria-live="polite"></div>
+    <p class="small muted" style="margin-top:12px">Your answers stay in this page — nothing is sent or saved. Match scores reflect only the preferences you state, never clinical suitability; a licensed therapist makes that call with you.</p>
+  </section>
+
+  <section aria-label="How trust works">
+    <p class="eyebrow">The trust layer</p>
+    <h2>Every signal, explained</h2>
+    <p class="lede">Weak trust signals are why people abandon therapy sign-up. CarePath treats each one as a product requirement, not a badge.</p>
+    <div class="grid grid3" style="margin-top:24px">
+      <div class="card">
+        <h3><span class="verified">✓</span> Licensed &amp; verified</h3>
+        <p class="muted">Every therapist’s license is checked against the state board registry before they can appear in matches, and re-checked on renewal. The badge links to what was verified and when — not just a checkmark.</p>
+      </div>
+      <div class="card">
+        <h3>Price before booking</h3>
+        <p class="muted">Session price, insurance accepted, and cancellation terms appear on the match card itself. If insurance coverage can’t be confirmed, we say so plainly and show the self-pay price instead of a guess.</p>
+      </div>
+      <div class="card">
+        <h3>Private by default</h3>
+        <p class="muted">Assessment answers are used only to rank matches. They’re never sold, never used for ads, and you can delete them at any time. Therapists see your preferences only after you choose to reach out.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-label="Product story">
+    <p class="eyebrow">Product story</p>
+    <h2>Why CarePath exists</h2>
+    <p class="lede">People seeking therapy abandon sign-up because matching feels opaque and trust signals are weak. They’re asked intimate questions, handed a stranger, and shown the price last. CarePath reverses that order: explain the match, show the price, earn the booking.</p>
+    <p class="muted" style="max-width:46rem">CarePath evolves my earlier <strong>Mindcare</strong> design work into a full product case: the same calm visual language, now with funnel ownership, an experiment plan, and trust &amp; safety requirements behind it.</p>
+
+    <div class="grid grid2" style="margin-top:24px">
+      <div class="card">
+        <h3>Persona — first-time seeker</h3>
+        <p class="muted"><strong>JTBD:</strong> “When I finally decide to get help, help me find a therapist who fits my life and budget — without making me feel judged or sold to.”</p>
+        <ul class="tight muted">
+          <li>Anxious about “choosing wrong” and starting over</li>
+          <li>Unsure what therapy costs or whether insurance helps</li>
+          <li>Needs evening or virtual options around work</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Persona — licensed therapist (supply)</h3>
+        <p class="muted"><strong>JTBD:</strong> “When I have open slots, send me clients whose needs match my specialties — and handle insurance and scheduling admin for me.”</p>
+        <ul class="tight muted">
+          <li>Wants fit quality over raw lead volume</li>
+          <li>Needs credentialing to be fast, not a second job</li>
+          <li>Needs control over availability and caseload</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Funnel analysis">
+    <p class="eyebrow">Funnel analysis</p>
+    <h2>Where seekers drop off — and the fix at each step</h2>
+    <p class="lede">The funnel we instrument from day one. Bar widths show the <em>expected</em> shape we design against, not measured results — CarePath has no live users yet, and this page doesn’t pretend otherwise.</p>
+    <div class="funnel">
+      <div class="fstage"><div class="fbar" style="width:100%">1 · Landing</div><p class="muted" style="margin:0"><strong>Risk:</strong> “Is this legit? What will it cost?” <strong>Fix:</strong> price range and verification explained above the fold; crisis resources visible, not buried.</p></div>
+      <div class="fstage"><div class="fbar" style="width:78%">2 · Assessment</div><p class="muted" style="margin:0"><strong>Risk:</strong> intimate questions with no payoff in sight. <strong>Fix:</strong> five short steps, progress shown, every question explains why it’s asked, skip always allowed.</p></div>
+      <div class="fstage"><div class="fbar" style="width:56%">3 · Match</div><p class="muted" style="margin:0"><strong>Risk:</strong> “Why this person? What if it’s wrong?” <strong>Fix:</strong> “why this match” reasons on every card, free rematch promise, transparent price and next opening.</p></div>
+      <div class="fstage"><div class="fbar" style="width:38%">4 · Booked</div><p class="muted" style="margin:0"><strong>Risk:</strong> insurance surprise, scheduling friction. <strong>Fix:</strong> coverage checked before confirming, one-tap slot pick, plain-language cancellation terms.</p></div>
+    </div>
+    <div class="note" style="margin-top:20px"><strong>Activation metric:</strong> a <em>completed match</em> — assessment finished, therapist chosen, first session requested. Everything in the funnel is judged by whether it moves that number without hurting match quality.</div>
+  </section>
+
+  <section aria-label="Experiment plan">
+    <p class="eyebrow">Experimentation</p>
+    <h2>A/B test: does explaining the match convert?</h2>
+    <div class="card" style="margin-top:20px">
+      <div class="tablewrap"><table>
+        <tr><th style="width:26%">Hypothesis</th><td>Showing “why this match” reasons and the session price on the match card increases completed matches, because opacity — not effort — is the main reason seekers abandon.</td></tr>
+        <tr><th>Control (A)</th><td>Match cards with name, photo, specialties only; price revealed at booking.</td></tr>
+        <tr><th>Variant (B)</th><td>Match cards with ranked “why this match” reasons, price/insurance, and next opening up front (the design in the prototype above).</td></tr>
+        <tr><th>Primary metric</th><td>Completed-match rate (assessment → session requested), per randomized visitor.</td></tr>
+        <tr><th>Guardrails</th><td>Rematch requests within 14 days (match quality), time-to-complete assessment, crisis-resource visibility unchanged, accessibility complaints, therapist-side acceptance rate.</td></tr>
+        <tr><th>Decision rule</th><td>Ship B if completed matches rise with no guardrail regression; if matches rise but rematches spike, we’ve bought conversion with bad fit — iterate on reasons, don’t ship.</td></tr>
+        <tr><th>Honesty note</th><td>This is a designed experiment, not a result. No test has run; no lift is claimed anywhere on this page.</td></tr>
+      </table></div>
+    </div>
+  </section>
+
+  <section aria-label="Trust safety and accessibility requirements">
+    <p class="eyebrow">Requirements</p>
+    <h2>Trust &amp; safety + accessibility</h2>
+    <div class="grid grid2" style="margin-top:20px">
+      <div class="card">
+        <h3>Trust &amp; safety</h3>
+        <ul class="tight muted">
+          <li>License verified against the state board before listing; re-verified at renewal; expired license = auto-delisted</li>
+          <li>Crisis resources (988) persistent in the flow, never gated behind sign-up</li>
+          <li>No diagnosis, no clinical claims, no “AI therapist” — matching is preference-based and labeled as such</li>
+          <li>Assessment data: minimum necessary, encrypted, deletable, never sold or used for advertising</li>
+          <li>Clear scope boundaries: minors, couples, and court-ordered care routed to appropriate services, not forced through the funnel</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Accessibility (WCAG 2.2 AA target)</h3>
+        <ul class="tight muted">
+          <li>Full keyboard path through the matcher; visible focus states; logical heading order</li>
+          <li>44px minimum touch targets; no information conveyed by color alone</li>
+          <li>Plain-language microcopy at a calm reading level; progress announced to screen readers</li>
+          <li>Respects reduced-motion; works at 200% zoom without horizontal scrolling</li>
+          <li>Spanish-language flow in the roadmap — language preference is a matching input, not an afterthought</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Scope and prioritization">
+    <p class="eyebrow">Scope &amp; prioritization</p>
+    <h2>MVP: the smallest thing that earns trust</h2>
+    <div class="inout" style="margin-top:20px">
+      <div class="card">
+        <h3>In scope</h3>
+        <ul class="tight muted">
+          <li>5-step guided assessment with progress, back/edit, skip</li>
+          <li>Ranked matches with “why this match” reasons</li>
+          <li>Verified credentials, transparent price/insurance, next opening</li>
+          <li>Slot pick + booking request with plain-language terms</li>
+          <li>Crisis resources throughout; funnel instrumentation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Deliberately out</h3>
+        <ul class="tight muted">
+          <li>Payments &amp; insurance claim filing (partner later)</li>
+          <li>Video sessions inside CarePath</li>
+          <li>Messaging/chat with therapists pre-booking</li>
+          <li>Diagnosis, symptom scoring, or treatment plans</li>
+          <li>Native apps — mobile web first</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>Prioritization (RICE-style, planning estimates)</h3>
+      <div class="tablewrap"><table>
+        <tr><th>Initiative</th><th>Why it ranks there</th><th>Call</th></tr>
+        <tr><td>“Why this match” + upfront pricing</td><td>Directly attacks the #1 abandonment cause; cheap to build</td><td><strong>Now</strong> (the A/B test above)</td></tr>
+        <tr><td>Insurance coverage check before booking</td><td>Removes the biggest post-match surprise; needs a partner API</td><td><strong>Next</strong></td></tr>
+        <tr><td>Free rematch flow</td><td>De-risks “choosing wrong”; protects match-quality guardrail</td><td><strong>Next</strong></td></tr>
+        <tr><td>Spanish-language flow</td><td>Expands reach in Dallas; translation + supply matching effort</td><td><strong>Later</strong></td></tr>
+        <tr><td>In-app video &amp; messaging</td><td>High build/compliance cost, low funnel impact at MVP</td><td><strong>Not yet</strong></td></tr>
+      </table></div>
+    </div>
+  </section>
+
+  <section aria-label="Roadmap and metrics">
+    <p class="eyebrow">Roadmap &amp; metrics</p>
+    <h2>Where it goes next</h2>
+    <div class="road" style="margin-top:20px">
+      <div class="card"><p class="phase">Phase 1 · MVP</p><h3>Match with reasons</h3><p class="muted">Guided assessment, explained matches, transparent pricing, booking request. Dallas–Fort Worth supply first, virtual + in-person.</p></div>
+      <div class="card"><p class="phase">Phase 2 · Confidence</p><h3>Coverage &amp; rematch</h3><p class="muted">Real-time insurance verification, free rematch flow, therapist availability sync, Spanish-language flow.</p></div>
+      <div class="card"><p class="phase">Phase 3 · Continuity</p><h3>Care that sticks</h3><p class="muted">Session reminders, between-session check-ins, outcome tracking with therapist consent, employer/EAP partnerships.</p></div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>Success metrics — targets, not results</h3>
+      <div class="tablewrap"><table>
+        <tr><th>Metric</th><th>Target</th><th>Why it matters</th></tr>
+        <tr><td>Completed-match rate (activation)</td><td>≥ 25% of assessment starters</td><td>The funnel’s whole job</td></tr>
+        <tr><td>Assessment completion</td><td>≥ 65% of starters</td><td>Proves the flow feels safe, not extractive</td></tr>
+        <tr><td>Rematch rate (14 days)</td><td>≤ 10% of bookings</td><td>Match quality guardrail</td></tr>
+        <tr><td>Time to first session</td><td>≤ 7 days median</td><td>Momentum matters when someone finally asks for help</td></tr>
+        <tr><td>Price-surprise complaints</td><td>~0</td><td>Transparency is the brand</td></tr>
+      </table></div>
+      <p class="small muted" style="margin-top:10px">Targets are planning goals set before launch. CarePath has no live users yet — when it does, this table gets replaced with measured numbers.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong style="color:var(--ink)">CarePath</strong> — therapy matching &amp; care onboarding, evolved from Mindcare. Flagship project in a five-project portfolio proving the full Product Owner &amp; Product Manager | Design-Led role.</p>
+    <p>Built by <strong style="color:var(--ink)">Ayodeji Taiwo</strong>, Dallas, TX · <a href="https://github.com/taiwoayodeji" target="_blank" rel="noopener">github.com/taiwoayodeji</a></p>
+    <p class="small">Repo <code>carepath-therapy-matching</code> is planned and not yet created — no link until it’s real. All therapist profiles are fictional sample data. If you’re in crisis, call or text <strong>988</strong> (US).</p>
+  </footer>
+</main>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
