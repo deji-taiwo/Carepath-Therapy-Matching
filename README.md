@@ -3,7 +3,7 @@
 A calm, trust-led path from "I need help" to a licensed therapist
 match you understand — with pricing and match reasons up front.
 
-[Live demo](https://taiwoayodeji.github.io/Carepath-Therapy-Matching/) · [Portfolio case study](https://taiwoayodeji.github.io/)
+[Live demo](https://deji-taiwo.github.io/Carepath-Therapy-Matching/) · [Portfolio case study](https://deji-taiwo.github.io/)
 
 ## Problem
 Therapy seekers abandon sign-up when matching is opaque and trust
@@ -37,4 +37,4 @@ Open `index.html` in a browser, or serve the folder:
 python3 -m http.server
 ```
 
-Built by Ayodeji Taiwo — Product Owner & Product Manager | Design-Led.
+Built by Deji Taiwo — Product Owner & Product Manager | Design-Led.
